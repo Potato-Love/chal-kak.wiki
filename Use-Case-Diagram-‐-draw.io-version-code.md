@@ -50,6 +50,4 @@ flowchart LR
 
     style SYSTEM fill:#FFFFFF,stroke:#1F4E79,stroke-width:2px
 
-<img width="1171" height="705" alt="image" src="https://github.com/user-attachments/assets/e94abec6-a4ca-4688-a891-81563eb4e588" />
-
 <img width="891" height="802" alt="image" src="https://github.com/user-attachments/assets/bc456247-0ef0-43ea-8448-d484bce7c9bb" />
